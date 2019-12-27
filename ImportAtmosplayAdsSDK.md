@@ -1,0 +1,68 @@
+## Android Studio
+### First Step: Add dependencies
+Add following codes in build.gradle file of project
+```
+dependencies {
+    implementation 'com.atmosplayads:atmosplayads:3.0.0'
+}
+```
+
+### Second Step: Sync Project
+Click "Sync Project with Gradle Files" button on the Android Studio's menu bar to download dependence files.
+
+## Eclipse
+### First Step: Import SDK jar
+Import [atmosplayads-3.0.0.jar](https://github.com/Atmosplay/AtmosplayAds-Android/raw/master/eclipseJar/atmosplayads-3.0.0.jar) into the Eclipse project's libs, and configure the build path, the main steps as follows,
+1. Right click the project on Eclipse, select Build Path and Configure Build Path...;
+2. Chooses Libraries table, click Add JARs... button;
+3. Select the jar file.
+
+also need move [assets](https://github.com/Atmosplay/AtmosplayAds-Android/tree/master/eclipseJar/assets) resources to your project assets directory.
+
+### Second Step: Regitsters AtmosplayAds SDK componets
+Registers necessary componets into AndroidManifest
+1. permissions
+```
+<!-- required permissions -->
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+<!-- optional permissions -->
+<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+```
+2. activity and receiver
+```xml
+<activity
+    android:name="com.atmosplayads.presenter.AtmosplayAdActivity"
+    android:configChanges="orientation|screenSize|keyboardHidden"
+    android:hardwareAccelerated="true"
+    android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+<activity
+    android:name="com.atmosplayads.presenter.NativeAdLandingPageActivity"
+    android:configChanges="orientation|screenSize|keyboardHidden"
+    android:hardwareAccelerated="true"
+    android:screenOrientation="portrait"
+    android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+<activity
+    android:name="com.atmosplayads.presenter.WebActivity"
+    android:configChanges="orientation|screenSize|keyboardHidden"
+    android:hardwareAccelerated="true"
+    android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+
+<receiver android:name="com.atmosplayads.AtmosplayAdsReceiver" >
+    <intent-filter>
+        <action android:name="android.intent.action.DOWNLOAD_COMPLETE" />
+    </intent-filter>
+</receiver>
+```
+
+## Proguard
+If the project need to be proguarded, put the following code into the proguard.pro file.
+```
+# AtmosplayAds
+-keep class com.atmosplayads.**{*;}
+```
+
+
+[GetDemo](https://github.com/yumimobi/YumiMediationSDKDemo-Android)
