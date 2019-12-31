@@ -1,10 +1,10 @@
 ## [GetStarted](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/GetStarted)
 - [Prerequisites](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/GetStarted#Prerequisites)
 
-## [Import the AtmosplayAds SDK](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportTheAtmosplayAdsSDK)
-- [Android Studio](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportTheAtmosplayAdsSDK#Android-Studio)
-- [Eclipse](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportTheAtmosplayAdsSDK#Eclipse)
-- [Proguard](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportTheAtmosplayAdsSDK#Proguard)
+## [Import the AtmosplayAds SDK](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportAtmosplayAdsSDK)
+- [Android Studio](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportAtmosplayAdsSDK#Android-Studio)
+- [Eclipse](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportAtmosplayAdsSDK#Eclipse)
+- [Proguard](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportAtmosplayAdsSDK#Proguard)
 ## Ad Formats
 - [Banner](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/Banner)
 - [Interstitial](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/Interstitial)

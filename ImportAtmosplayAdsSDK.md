@@ -1,10 +1,16 @@
 ## Android Studio
-### First Step: Add dependencies
-Add following codes in build.gradle file of project
+### First Step: Add dependencies and permissions
+a.Add following codes in build.gradle file of project
 ```
 dependencies {
     implementation 'com.atmosplayads:atmosplayads:3.0.0'
 }
+```
+
+b. add permissions into AndroidManifest
+```
+<!-- Required for China-Mainland Traffic app -->
+<uses-permission android:name="android.permission.READ_PHONE_STATE" />
 ```
 
 ### Second Step: Sync Project
@@ -26,6 +32,8 @@ Registers necessary componets into AndroidManifest
 <!-- required permissions -->
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<!-- Required for China-Mainland Traffic app -->
+<uses-permission android:name="android.permission.READ_PHONE_STATE" />
 
 <!-- optional permissions -->
 <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
