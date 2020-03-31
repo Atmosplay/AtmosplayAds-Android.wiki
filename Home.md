@@ -5,6 +5,7 @@
 ## [Import the AtmosplayAds SDK](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportAtmosplayAdsSDK)
 - [Android Studio](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportAtmosplayAdsSDK#Android-Studio)
 - [Eclipse](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportAtmosplayAdsSDK#Eclipse)
+- [Add the MSA SDK to your app](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportAtmosplayAdsSDK#Add-the-MSA-SDK-to-your-app)
 - [Proguard](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ImportAtmosplayAdsSDK#Proguard)
 
 ## Ad Formats
@@ -15,6 +16,8 @@
   - [Managed Rendering Native](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/ManagedRenderingNative)
   - [Self Rendering Native](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/SelfRenderingNative)
 - [Splash](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/Splash)
+- [FloatAd](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/FloatAd)
+- [WindowAd](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/WindowAd)
 
 ## [GDPR](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/GDPR)
 

@@ -53,7 +53,7 @@ interface AtmosplayAdListener {
     // the ad game end, game landing page will showing
     void onVideoFinished();
 
-    // // This is a callback of completing the whole event (showing, playing, quitting from landing page), which means the reward shall be given
+    // This is a callback of completing the whole event (showing, playing, quitting from landing page), which means the reward shall be given
     void onUserEarnedReward();
 
     // error occurs when showing ad

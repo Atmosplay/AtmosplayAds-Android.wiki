@@ -3,7 +3,7 @@
 a.Add following codes in build.gradle file of project
 ```
 dependencies {
-    implementation 'com.atmosplayads:atmosplayads:3.0.0'
+    implementation 'com.atmosplayads:atmosplayads:3.1.0'
 }
 ```
 
@@ -18,7 +18,7 @@ Click "Sync Project with Gradle Files" button on the Android Studio's menu bar t
 
 ## Eclipse
 ### First Step: Import SDK jar
-Import [atmosplayads-3.0.0.jar](https://github.com/Atmosplay/AtmosplayAds-Android/raw/master/eclipseJar/atmosplayads-3.0.0.jar) into the Eclipse project's libs, and configure the build path, the main steps as follows,
+Import [atmosplayads-3.1.0.jar](https://github.com/Atmosplay/AtmosplayAds-Android/raw/master/eclipseJar/atmosplayads-3.1.0.jar) into the Eclipse project's libs, and configure the build path, the main steps as follows,
 1. Right click the project on Eclipse, select Build Path and Configure Build Path...;
 2. Chooses Libraries table, click Add JARs... button;
 3. Select the jar file.
@@ -64,6 +64,18 @@ Registers necessary componets into AndroidManifest
     </intent-filter>
 </receiver>
 ```
+
+## Add the MSA SDK to your app
+
+To enable the Atmosplay SDK can to read OAID values using the MSA SDK, copy the MSA SDK (AAR file) to the libs directory of your project and set the dependency. You also need to copy the supplierconfig.json to the assets directory of your project.
+
+> You can find the MSA SDK and detailed instructions [here.](http://www.msa-alliance.cn/col.jsp?id=120)
+
+<div style="background-color:rgb(228,244,253);padding:10px;">
+<span style="color:rgb(62,113,167);">
+<b>Important：</b>Required for China-Mainland Traffic app. If you do n’t add it will affect the advertising revenue, Googleplay can not add it.
+</span>
+</div>
 
 ## Proguard
 If the project need to be proguarded, put the following code into the proguard.pro file.
