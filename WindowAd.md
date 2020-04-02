@@ -18,7 +18,7 @@ mWindowAd.setWindowAdListener(WindowAdListener)
 
 show WindowAd
 ```java
-// Before showing, please set the position coordinates of the window ad display and the width of the window button
+// Before showing, please set the position coordinates and the width of the window
 // pointX: position coordinates X (Units are pixels)
 // pointY: position coordinates Y (Units are pixels)
 // width: width (Units are pixels)
