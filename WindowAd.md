@@ -68,7 +68,7 @@ interface WindowAdListener {
 
 ## Other methods
 ```java
-// This method can determin whether an add has been loaded.
+// This method can determin whether any ads has been loaded.
 boolean isReady(AD_UNIT_ID)
 // Hidden WindowAd view 
 void hiddenWindowAd();
