@@ -16,6 +16,13 @@ mWindowAd.setWindowAdListener(WindowAdListener)
 
 ## Display and Destroy
 
+This method add the window ad to your screen.
+
+warning:
+
+1. if you want to update the position, call the updatePointAndWidth(activity, pointX, pointY, width); please.
+2. if you want to show again after hiding, call the showAgainAfterHiding(); please.
+
 show WindowAd
 ```java
 // Before showing, please set the position coordinates and the width of the window
@@ -73,6 +80,7 @@ boolean isReady(AD_UNIT_ID)
 // Hidden WindowAd view 
 void hiddenWindowAd();
 // Show hidden WindowAd view again
+// Then the user will see the ad again.
 void showAgainAfterHiding();
 ```
 

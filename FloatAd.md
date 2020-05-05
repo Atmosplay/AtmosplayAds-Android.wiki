@@ -16,6 +16,12 @@ mFloatAd.loadAd(AD_UNIT_ID, AtmosplayAdLoadListener)
 [AtmosplayAdLoadListener definition](https://github.com/Atmosplay/AtmosplayAds-Android/wiki/FloatAd#AtmosplayAdLoadListener-definition)
 
 ## Display and Destroy
+This method add the float ad to your screen.
+
+warning:
+
+1. if you want to update the position, call the updatePointAndWidth(activity, pointX, pointY, width); please.
+2. if you want to show again after hiding, call the showAgainAfterHiding(); please.
 
 show FloatAd
 ```java
@@ -93,6 +99,7 @@ boolean isReady(AD_UNIT_ID)
 // hidden FloatAd button view 
 void hiddenFloatAd();
 // Show hidden FloatAd button view again
+// Then the user will see the ad again.
 void showAgainAfterHiding();
 ```
 
