@@ -18,33 +18,15 @@ mWindowAd.setWindowAdListener(WindowAdListener)
 
 This method add the window ad to your screen.
 
-warning:
-
-1. if you want to update the position, call the updatePointAndWidth(activity, pointX, pointY, width); please.
-2. if you want to show again after hiding, call the showAgainAfterHiding(); please.
-
 show WindowAd
 ```java
+// Show WindowAd
 // Before showing, please set the position coordinates and the width of the window
+// activity: activity
 // pointX: position coordinates X (Units are pixels)
 // pointY: position coordinates Y (Units are pixels)
 // width: width (Units are pixels)
-mWindowAd.setPointAndWidth(pointX, pointY, width)
-
-// Show WindowAd
-// activity: activity
-mWindowAd.show(activity)
-```
-
-
-## Update WindowAd position coordinates and width
-```java
-// Update WindowAd position coordinates and width
-// activity: activity
-// pointX: position coordinates X (pixels)
-// pointY: position coordinates Y (pixels)
-// width: width (pixels)
-updatePointAndWidth(activity, pointX, pointY, width);
+mWindowAd.show(activity, pointX, pointY, width)
 ```
 
 Destroy WindowAd:
@@ -76,12 +58,9 @@ interface WindowAdListener {
 ## Other methods
 ```java
 // This method can determin whether any ads has been loaded.
-boolean isReady(AD_UNIT_ID)
-// Hidden WindowAd view 
-void hiddenWindowAd();
-// Show hidden WindowAd view again
-// Then the user will see the ad again.
-void showAgainAfterHiding();
+boolean isReady()
+// Close WindowAd view , If you need to display again after closing, please call the show WindowAd advertising interface
+void closeWindowAd();
 ```
 
 The [WindowAdSample](https://github.com/Atmosplay/AtmosplayAds-Android/tree/master/app/src/main/java/com/atmosplayads/demo/sample/WindowAdSample.java) file is the Window sample code.

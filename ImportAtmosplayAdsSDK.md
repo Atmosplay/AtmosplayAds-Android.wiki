@@ -3,7 +3,7 @@
 a.Add following codes in build.gradle file of project
 ```
 dependencies {
-    implementation 'com.atmosplayads:atmosplayads:3.1.0'
+    implementation 'com.atmosplayads:atmosplayads:3.2.1'
 }
 ```
 
@@ -18,7 +18,7 @@ Click "Sync Project with Gradle Files" button on the Android Studio's menu bar t
 
 ## Eclipse
 ### First Step: Import SDK jar
-Import [atmosplayads-3.1.0.jar](https://github.com/Atmosplay/AtmosplayAds-Android/raw/master/eclipseJar/atmosplayads-3.1.0.jar) into the Eclipse project's libs, and configure the build path, the main steps as follows,
+Import [atmosplayads-3.1.0.jar](https://github.com/Atmosplay/AtmosplayAds-Android/raw/master/eclipseJar/atmosplayads-3.2.1.jar) into the Eclipse project's libs, and configure the build path, the main steps as follows,
 1. Right click the project on Eclipse, select Build Path and Configure Build Path...;
 2. Chooses Libraries table, click Add JARs... button;
 3. Select the jar file.
